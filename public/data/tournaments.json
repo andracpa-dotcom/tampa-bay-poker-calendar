@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:31:16.778664Z",
+  "generated_at": "2026-12-06T18:22:58.228552Z",
   "rooms": [
     {
       "id": "derby-lane",
@@ -37,138 +37,8 @@
       "city": "Sarasota"
     }
   ],
-  "tournament_count": 142,
+  "tournament_count": 134,
   "tournaments": [
-    {
-      "room_id": "one-eyed-jacks",
-      "room_name": "One Eyed Jacks (Sarasota)",
-      "city": "Sarasota",
-      "date": "2026-12-05",
-      "time": "11:00AM",
-      "name": "$170 NL Hold'em - Bounty",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 170,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-170-1100am-nl-holdem-170-bounty-poker-tournament-012d263d-8e0d-48f7-90ae-f16a58bcae73?topid=312115-2026-12-05",
-      "structure_url": "https://betatjacks.com/tournaments/"
-    },
-    {
-      "room_id": "hard-rock-tampa",
-      "room_name": "Seminole Hard Rock Tampa",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "11:00AM",
-      "name": "$600 NL Hold'em - Tampa December 2026 Mega Stack 600 Nl Holdem Mega Stack Hard Rock Tampa",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 600,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/2026-tampa-december-2026-mega-stack-600-nl-holdem-mega-stack-hard-rock-tampa?topid=313640-37841",
-      "structure_url": "https://www.shrtpoker.com/"
-    },
-    {
-      "room_id": "derby-lane",
-      "room_name": "Win Derby at Derby Lane",
-      "city": "St. Petersburg",
-      "date": "2026-12-05",
-      "time": "12:00PM",
-      "name": "$60 NL Hold'em - 3.5K GTD",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/derby-lane-st-petersburg-60-1200pm-nl-holdem-60-3-5k-gte-poker-tournament-3fd717ad-0581-434c-b71f-f735cc8abdbc?topid=312591-2026-12-05",
-      "structure_url": "http://www.derbylanepoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "1:00PM",
-      "name": "$80 NL Hold'em - Super Stack 3K Gtd",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 80,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-80-100pm-nl-holdem-80-super-stack-3k-gtd-poker-tournament-d5a5f62d-52fb-421a-ab29-81610a90d923?topid=312447-2026-12-05",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
-    {
-      "room_id": "tgt-poker",
-      "room_name": "TGT Poker and Racebook",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "2:00PM",
-      "name": "$50 NL Hold'em - Twin River Holdem 50 Buy In",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 50,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-50-200pm-nl-holdem-twin-river-holdem-50-buy-in-poker-tournament-104fc3c5-8af8-427f-b9b2-6aa985ad5184?topid=310938-2026-12-05",
-      "structure_url": "http://tgtpoker.com/"
-    },
-    {
-      "room_id": "derby-lane",
-      "room_name": "Win Derby at Derby Lane",
-      "city": "St. Petersburg",
-      "date": "2026-12-05",
-      "time": "6:00PM",
-      "name": "$100 NL Hold'em - Childrens Home Fundraiser",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 100,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/derby-lane-st-petersburg-100-600pm-nl-holdem-childrens-home-fundraiser-poker-tournament?topid=312592-2026-12-05",
-      "structure_url": "http://www.derbylanepoker.com/"
-    },
-    {
-      "room_id": "one-eyed-jacks",
-      "room_name": "One Eyed Jacks (Sarasota)",
-      "city": "Sarasota",
-      "date": "2026-12-05",
-      "time": "6:30PM",
-      "name": "$100 NL Hold'em - Madness",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 100,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-100-630pm-nl-holdem-100-madness-poker-tournament-d0ad196a-32ea-4bbb-8c01-ecb65134a1a6?topid=312119-2026-12-05",
-      "structure_url": "https://betatjacks.com/tournaments/"
-    },
-    {
-      "room_id": "tgt-poker",
-      "room_name": "TGT Poker and Racebook",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "6:45PM",
-      "name": "$110 NL Hold'em - Stratosphere Stack 100 000 Chips 25 Bounties",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 110,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-110-645pm-nl-holdem-110-stratosphere-stack-100-000-chips-25-bounties-poker-tournament-53506f05-a669-459a-99b0-ccd3350114c7?topid=310937-2026-12-05",
-      "structure_url": "http://tgtpoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "7:00PM",
-      "name": "$60 NL Hold'em - Super Stack 2 000 Gtd",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-60-700pm-nl-holdem-60-super-stack-2-000-gtd-poker-tournament-8731e933-bf0c-47dc-8275-9b4a98766eac?topid=312445-2026-12-05",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
-    {
-      "room_id": "hard-rock-tampa",
-      "room_name": "Seminole Hard Rock Tampa",
-      "city": "Tampa",
-      "date": "2026-12-05",
-      "time": "9:00AM",
-      "name": "$80 NL Hold'em - Last Chance Satellite Into 600 Mega Stack",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 80,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/hard-rock-tampa-80-900am-nl-holdem-last-chance-satellite-into-600-mega-stack-poker-tournament-38ac58e8-de67-4e72-87d0-41b873b5d793?topid=313714-2026-12-05",
-      "structure_url": "https://www.shrtpoker.com/"
-    },
     {
       "room_id": "hard-rock-tampa",
       "room_name": "Seminole Hard Rock Tampa",
@@ -218,8 +88,21 @@
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 120,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-120-100pm-nl-holdem-120-nlh-poker-tournament-820c1e03-7903-42ca-bfb1-1f73345493ca?topid=312124-2026-12-06",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-120-100pm-nl-holdem-120-nlh-poker-tournament-312124?topid=312124-2026-12-06",
       "structure_url": "https://betatjacks.com/tournaments/"
+    },
+    {
+      "room_id": "silks-tampa-bay-downs",
+      "room_name": "The Silks at Tampa Bay Downs",
+      "city": "Tampa",
+      "date": "2026-12-06",
+      "time": "1:00PM",
+      "name": "$60 NL Hold'em - Super Stack Blitz",
+      "game_type": "NL Hold'em",
+      "game_code": "NLH",
+      "buyin": 60,
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-60-100pm-nl-holdem-60-super-stack-blitz-poker-tournament-314469?topid=314469-2026-12-06",
+      "structure_url": "https://www.tampabaydowns.com/poker/"
     },
     {
       "room_id": "one-eyed-jacks",
@@ -246,6 +129,19 @@
       "buyin": 60,
       "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-60-615pm-nl-holdem-crazy-pineapple-60-buy-in-poker-tournament-3ead3840-87ae-4df7-a574-c4d0dc7068d9?topid=310917-2026-12-06",
       "structure_url": "http://tgtpoker.com/"
+    },
+    {
+      "room_id": "silks-tampa-bay-downs",
+      "room_name": "The Silks at Tampa Bay Downs",
+      "city": "Tampa",
+      "date": "2026-12-06",
+      "time": "7:00PM",
+      "name": "$80 NL Hold'em - Super Stack 2K Gtd",
+      "game_type": "NL Hold'em",
+      "game_code": "NLH",
+      "buyin": 80,
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-80-700pm-nl-holdem-80-super-stack-2k-gtd-poker-tournament-314470?topid=314470-2026-12-06",
+      "structure_url": "https://www.tampabaydowns.com/poker/"
     },
     {
       "room_id": "hard-rock-tampa",
@@ -556,7 +452,7 @@
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 40,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-40-100pm-nl-holdem-40-fab-40-poker-tournament-4ceec31a-8cc4-4589-a6f9-5e5e74f3438f?topid=312165-2026-12-10",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-40-100pm-nl-holdem-40-fab-40-poker-tournament-312165?topid=312165-2026-12-10",
       "structure_url": "https://betatjacks.com/tournaments/"
     },
     {
@@ -595,7 +491,7 @@
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-60-630pm-nl-holdem-60-mega-stack-poker-tournament-701dddae-1846-4111-947e-31ab9534822c?topid=312168-2026-12-10",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-60-630pm-nl-holdem-60-mega-stack-poker-tournament-312168?topid=312168-2026-12-10",
       "structure_url": "https://betatjacks.com/tournaments/"
     },
     {
@@ -647,7 +543,7 @@
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 300,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-300-100pm-nl-holdem-300-rake-free-poker-tournament-645e2b87-047d-4e53-8b61-cc3b0467f8a2?topid=312176-2026-12-11",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-300-100pm-nl-holdem-300-rake-free-poker-tournament-312176?topid=312176-2026-12-11",
       "structure_url": "https://betatjacks.com/tournaments/"
     },
     {
@@ -725,7 +621,7 @@
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 170,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-170-1100am-nl-holdem-170-bounty-poker-tournament-558d7d57-f4f3-454f-a619-713a18e47cb4?topid=312185-2026-12-12",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-170-1100am-nl-holdem-170-bounty-poker-tournament-312185?topid=312185-2026-12-12",
       "structure_url": "https://betatjacks.com/tournaments/"
     },
     {
@@ -1539,12 +1435,12 @@
       "room_name": "TGT Poker and Racebook",
       "city": "Tampa",
       "date": "2026-12-23",
-      "time": "5:00PM",
-      "name": "$99 NL Hold'em - 999 Gtd Pre Christmas 99 Buy In Flop Four 9S Jackpot 1 999",
+      "time": "6:00PM",
+      "name": "$99 NL Hold'em - Pre Christmas 9 999 Guarantee 99 Buy In",
       "game_type": "NL Hold'em",
       "game_code": "NLH",
       "buyin": 99,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-99-500pm-nl-holdem-14-999-gtd-pre-christmas-99-buy-in-flop-four-9s-jackpot-1-999-poker-tournament?topid=310916-2026-12-23",
+      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-99-600pm-nl-holdem-pre-christmas-9-999-guarantee-99-buy-in-poker-tournament?topid=314419-2026-12-23",
       "structure_url": "http://tgtpoker.com/"
     },
     {
