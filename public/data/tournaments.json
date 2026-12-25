@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:55:55.648652Z",
+  "generated_at": "2026-12-25T16:57:38.245637Z",
   "rooms": [
     {
       "id": "derby-lane",
@@ -37,60 +37,8 @@
       "city": "Sarasota"
     }
   ],
-  "tournament_count": 55,
+  "tournament_count": 51,
   "tournaments": [
-    {
-      "room_id": "derby-lane",
-      "room_name": "Win Derby at Derby Lane",
-      "city": "St. Petersburg",
-      "date": "2026-12-24",
-      "time": "11:00AM",
-      "name": "$60 NL Hold'em - 1.2K GTD",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/derby-lane-st-petersburg-60-1100am-nl-holdem-60-1-2k-gte-poker-tournament-7807f211-6a91-4ccd-b7af-3b8fc9e17a2f?topid=316279-2026-12-24",
-      "structure_url": "http://www.derbylanepoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-24",
-      "time": "12:00PM",
-      "name": "$60 NL Hold'em - Christamas Eve Turbo",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-60-1200pm-nl-holdem-60-christamas-eve-turbo-poker-tournament?topid=316009-2026-12-24",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
-    {
-      "room_id": "tgt-poker",
-      "room_name": "TGT Poker and Racebook",
-      "city": "Tampa",
-      "date": "2026-12-24",
-      "time": "1:00PM",
-      "name": "$65 NL Hold'em - 027 Gtd Satellite 5 270 Seats Gtd",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 65,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-65-100pm-nl-holdem-62-027-gtd-satellite-5-270-seats-gtd-poker-tournament?topid=310829-2026-12-24",
-      "structure_url": "http://tgtpoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-24",
-      "time": "7:00PM",
-      "name": "NL Hold'em Freeroll - Closed No Tournament",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 0,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-700pm-nl-holdem-closed-no-tournament-poker-tournament?topid=316003-2026-12-24",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
     {
       "room_id": "silks-tampa-bay-downs",
       "room_name": "The Silks at Tampa Bay Downs",
