@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:57:38.245637Z",
+  "generated_at": "2026-12-26T15:58:30.367097Z",
   "rooms": [
     {
       "id": "derby-lane",
@@ -37,47 +37,8 @@
       "city": "Sarasota"
     }
   ],
-  "tournament_count": 51,
+  "tournament_count": 48,
   "tournaments": [
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-25",
-      "time": "1:00PM",
-      "name": "NL Hold'em Freeroll - Closed No Tournament",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 0,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-100pm-nl-holdem-closed-no-tournament-poker-tournament?topid=316008-2026-12-25",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
-    {
-      "room_id": "derby-lane",
-      "room_name": "Win Derby at Derby Lane",
-      "city": "St. Petersburg",
-      "date": "2026-12-25",
-      "time": "6:30PM",
-      "name": "$60 NL Hold'em - 1.2K GTD",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/derby-lane-st-petersburg-60-630pm-nl-holdem-60-1-2k-gte-poker-tournament?topid=317634-2026-12-25",
-      "structure_url": "http://www.derbylanepoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2026-12-25",
-      "time": "7:00PM",
-      "name": "NL Hold'em Freeroll - Closed No Tournament",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 0,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-700pm-nl-holdem-closed-no-tournament-poker-tournament-a26fa2b7-4e75-47ba-92f4-cd79b01d1458?topid=316010-2026-12-25",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
     {
       "room_id": "one-eyed-jacks",
       "room_name": "One Eyed Jacks (Sarasota)",
