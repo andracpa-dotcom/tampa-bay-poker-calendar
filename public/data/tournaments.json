@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:49:47.615050Z",
+  "generated_at": "2027-01-02T16:42:34.035885Z",
   "rooms": [
     {
       "id": "derby-lane",
@@ -37,99 +37,8 @@
       "city": "Sarasota"
     }
   ],
-  "tournament_count": 176,
+  "tournament_count": 169,
   "tournaments": [
-    {
-      "room_id": "derby-lane",
-      "room_name": "Win Derby at Derby Lane",
-      "city": "St. Petersburg",
-      "date": "2027-01-01",
-      "time": "12:00PM",
-      "name": "$127 NL Hold'em - 20 270 GTD",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 127,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/derby-lane-st-petersburg-127-1200pm-nl-holdem-127-20-270-gte-poker-tournament?topid=313669-2027-01-01",
-      "structure_url": "http://www.derbylanepoker.com/"
-    },
-    {
-      "room_id": "one-eyed-jacks",
-      "room_name": "One Eyed Jacks (Sarasota)",
-      "city": "Sarasota",
-      "date": "2027-01-01",
-      "time": "1:00PM",
-      "name": "$300 NL Hold'em - Rake Free",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 300,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-300-100pm-nl-holdem-300-rake-free-poker-tournament-e4b18c37-e5f4-4b85-8266-43e735bf3f98?topid=312221-2027-01-01",
-      "structure_url": "https://betatjacks.com/tournaments/"
-    },
-    {
-      "room_id": "tgt-poker",
-      "room_name": "TGT Poker and Racebook",
-      "city": "Tampa",
-      "date": "2027-01-01",
-      "time": "1:00PM",
-      "name": "$45 NL Hold'em - 999 Guarantee Satellite 8 199 Seats Gtd",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 45,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-45-100pm-nl-holdem-19-999-guarantee-satellite-8-199-seats-gtd-poker-tournament-24cb3c25-6ad3-48bd-a891-a260ed87d008?topid=311052-2027-01-01",
-      "structure_url": "http://tgtpoker.com/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2027-01-01",
-      "time": "1:00PM",
-      "name": "$100 NL Hold'em - Super Stack 20 Bounties",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 100,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-100-100pm-nl-holdem-100-super-stack-20-bounties-poker-tournament-656b27d7-2078-4b43-a116-29aad79779dc?topid=316025-2027-01-01",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
-    {
-      "room_id": "tgt-poker",
-      "room_name": "TGT Poker and Racebook",
-      "city": "Tampa",
-      "date": "2027-01-01",
-      "time": "4:00PM",
-      "name": "$199 NL Hold'em - 999 Gtd 99 Problems Big Brother 199 Buy In Flop Four 9S Jackpot 2 499",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 199,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/tgt-poker-tampa-199-400pm-nl-holdem-19-999-gtd-99-problems-big-brother-199-buy-in-flop-four-9s-jackpot-2-499-poker-tournament-9d941791-01d4-4375-84ec-3b57e337d5bc?topid=311053-2027-01-01",
-      "structure_url": "http://tgtpoker.com/"
-    },
-    {
-      "room_id": "one-eyed-jacks",
-      "room_name": "One Eyed Jacks (Sarasota)",
-      "city": "Sarasota",
-      "date": "2027-01-01",
-      "time": "6:30PM",
-      "name": "$45 NL Hold'em - Friday Night Madness",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 45,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/one-eyed-jacks-sarasota-45-630pm-nl-holdem-45-friday-night-madness-poker-tournament-9bdfbb5b-ed05-4243-9804-2f9b6d2c2ee8?topid=312158-2027-01-01",
-      "structure_url": "https://betatjacks.com/tournaments/"
-    },
-    {
-      "room_id": "silks-tampa-bay-downs",
-      "room_name": "The Silks at Tampa Bay Downs",
-      "city": "Tampa",
-      "date": "2027-01-01",
-      "time": "7:00PM",
-      "name": "$60 NL Hold'em - Friday 3 500 Gtd",
-      "game_type": "NL Hold'em",
-      "game_code": "NLH",
-      "buyin": 60,
-      "pokeratlas_url": "https://www.pokeratlas.com/poker-tournament/the-silks-poker-room-tampa-60-700pm-nl-holdem-60-friday-3-500-gtd-poker-tournament-85274d2b-2ee6-47c2-a42b-8e8c732888fd?topid=316022-2027-01-01",
-      "structure_url": "https://www.tampabaydowns.com/poker/"
-    },
     {
       "room_id": "one-eyed-jacks",
       "room_name": "One Eyed Jacks (Sarasota)",
@@ -2328,5 +2237,11 @@
       "structure_url": "https://betatjacks.com/tournaments/"
     }
   ],
-  "stale_rooms": []
+  "stale_rooms": [
+    "derby-lane",
+    "hard-rock-tampa",
+    "silks-tampa-bay-downs",
+    "tgt-poker",
+    "one-eyed-jacks"
+  ]
 }
